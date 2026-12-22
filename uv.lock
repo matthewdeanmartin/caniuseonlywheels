@@ -225,7 +225,7 @@ dev = [
     { name = "distlib", marker = "python_full_version >= '3.11'" },
     { name = "flake8", marker = "python_full_version >= '3.11'", specifier = ">1" },
     { name = "isort", marker = "python_full_version >= '3.11'", specifier = ">=5.13" },
-    { name = "keepachangelog-manager-fork", marker = "python_full_version >= '3.11'", specifier = "==6.10.1" },
+    { name = "keepachangelog-manager-fork", marker = "python_full_version >= '3.11'", specifier = ">=6.11.1" },
     { name = "mypy", marker = "python_full_version >= '3.11'", specifier = ">=1.8" },
     { name = "pylint", marker = "python_full_version >= '3.11'", specifier = ">=3.0" },
     { name = "pytest", marker = "python_full_version >= '3.11'", specifier = ">=7.4.3" },
@@ -966,7 +966,7 @@ wheels = [
 
 [[package]]
 name = "keepachangelog-manager-fork"
-version = "6.10.1"
+version = "6.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inquirer" },
@@ -977,9 +977,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "urllib3", version = "2.8.0", source = { registry = "https://pypi.org/simple" } },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/e9/a4127d0473f22392829d958ea302b1d08cbf82c51cb01fe183090468e5b2/keepachangelog_manager_fork-6.10.1.tar.gz", hash = "sha256:49beb0519abf967f858d426b075d11a02e028c8302c49abd9b60419d9c91a845", size = 1380469, upload-time = "2026-10-14T02:32:22.179Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/4c/168a564e515ab3119a6253f317941d034ab9c2b8a586c11d62f65419b6a1/keepachangelog_manager_fork-6.11.1.tar.gz", hash = "sha256:ff2a05cc0d47258c3655847063e24e9d4b3f836f5a3684bdcede3defd1d64147", size = 1419978, upload-time = "2026-12-22T19:53:58.906Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/1f/56392e4bf05bcc1b7e7fb6b690f224ddd29fb2dc55a336e6935f97e5440a/keepachangelog_manager_fork-6.10.1-py3-none-any.whl", hash = "sha256:1721af756fa27ea39ffbdbd0f9ab4dbbdf034e773a7251b29855557852376858", size = 217233, upload-time = "2026-10-14T02:32:20.759Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/40/5902a256a164f9e9b4997e971e37b6f88a021f5fb51e30d56ad9c2f6d683/keepachangelog_manager_fork-6.11.1-py3-none-any.whl", hash = "sha256:9fcf041a801ed20ca425278a803a169f698fc26bc5c34e80252761be4837247c", size = 239866, upload-time = "2026-12-22T19:53:57.256Z" },
 ]
 
 [[package]]
