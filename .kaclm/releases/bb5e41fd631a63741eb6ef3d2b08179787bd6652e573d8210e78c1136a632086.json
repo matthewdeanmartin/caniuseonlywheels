@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "tag": "v8.0.0",
+  "version": "8.0.0",
+  "base_sha": "53d20a655cc59c11d31100e777279eceb4d49d20",
+  "component": "default",
+  "repository": "matthewdeanmartin/caniuseonlywheels",
+  "release_id": null,
+  "tag_sha": "",
+  "changelog": "CHANGELOG.md",
+  "version_files": [
+    "pyproject.toml",
+    "uv.lock"
+  ]
+}
