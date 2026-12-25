@@ -1,6 +1,6 @@
 # What the result means
 
-The unreleased resolved-set checker tests **each recorded exact version** against
+The resolved-set checker tests **each recorded exact version** against
 published release files using the running Python's interpreter, ABI and platform
 tags, plus `Requires-Python`. Wheels from other versions, incompatible tags,
 yanked files and suggestions to replace a package do not count. HTTP failures,
@@ -33,7 +33,7 @@ Use your installer's wheel-only option for the real install:
 python -m pip install --only-binary :all: -r wheels.txt
 ```
 
-The published 1.0.11 release predates this repair. Its name-based traversal can
+Releases up to and including 1.0.11 use an older checker. Its name-based traversal can
 miss source-only dependencies, accept historical/incompatible wheels, and report
-success after metadata errors. Do not use that release's success result as an
+success after metadata errors. Do not use those releases' success results as an
 installation gate.

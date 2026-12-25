@@ -11,10 +11,20 @@ matching Git tag in this checkout.
 ## [Unreleased]
 ### Changed
 - Prepare releases through GitHub drafts, an automated version-bump PR, and a validated PyPI publish job.
+- `--requirements` now accepts only flat `name==version` exports and rejects ranges, URLs, hashes and nested files instead of skipping them.
+- Exit with 3 for missing wheels and 2 for unknown results or unsupported input.
 
 ### Fixed
 - Check every exact version in a resolved environment or flat requirements lock, including transitive dependencies, for a compatible wheel on the running Python.
 - Report missing wheels separately from unknown results instead of treating incomplete metadata as success.
+- Stop crashing at startup on Python 3.12 and later with `No module named imp`.
+- Stop reporting success for source-only packages such as `docopt`.
+
+### Removed
+- Checking by project name or root metadata (`--projects`, `--metadata`, and the setup.py command) and `--exclude`. These could not establish a full dependency set; use `--venv` or `--requirements` with an exact-pinned export.
+
+### Added
+- `--venv` audits every distribution installed in the running virtual environment.
 
 ## [1.0.11] - 2021-12-06
 ### Changed

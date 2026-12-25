@@ -1,7 +1,7 @@
 # Usage
 
-These instructions describe the **unreleased resolved-set repair**. The published
-1.0.11 release still uses the older project-name check.
+These instructions apply to releases newer than 1.0.11. Version 1.0.11 and earlier
+use an older, unreliable project-name check.
 
 Run the checker on the Python interpreter and platform you intend to install on.
 It checks that interpreter's implementation, ABI and platform tags; there is no

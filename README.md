@@ -22,7 +22,7 @@ But now you need to find out one by one, what in your requirements.txt doesn't s
 
 Fortunately, here is a tool, based on the guts of caniusepython3.
 
-**Unreleased repair:** The checkout now audits an already resolved environment or a flat exact-pinned requirements lock. It checks every recorded version, including transitive dependencies, for a wheel compatible with the running Python. Missing wheels and unknown checks fail separately. Published 1.0.11 still has the older name-based checker and can report false success; the behavior below is not released yet.
+**Upgrading from 1.0.11 or earlier:** Those releases check by project name, can report false success, and crash on Python 3.12+. Later releases audit an already resolved environment or a flat exact-pinned requirements lock. They check every recorded version, including transitive dependencies, for a wheel compatible with the running Python. Missing wheels and unknown checks fail separately.
 
 **Scope:** No dependency resolution, package installs, imports or source builds. Index/metadata errors never count as wheel support. Read the [usage guide](docs/usage.md) and [limitations](docs/limitations.md) for supported inputs and metadata limits.
 
@@ -56,7 +56,7 @@ Piwheels.org is now another volunteer organization you will depend on in addtion
 
 
 ## Installation
-The published wheel predates the resolved-set repair described here.
+The behavior described here needs a release newer than 1.0.11.
 
 ```bash
 pip install caniuseonlywheels  --only-binary=:all:
