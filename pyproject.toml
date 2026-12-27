@@ -6,7 +6,7 @@ readme = "README.md"
 license-files = ["LICENSE"]
 requires-python = ">=3.7,<4.0"
 authors = [{ name = "Matthew Martin", email = "matthewdeanmartin@gmail.com" }]
-keywords = ["supply-chain", "wheels"]
+keywords = ["python-wheels", "pip", "dependency-analysis", "supply-chain-security", "sdist"]
 license = "MIT"
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -22,6 +22,7 @@ classifiers = [
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
+    "Topic :: Software Development :: Quality Assurance",
 ]
 dependencies = [
     "packaging>=20.9",
